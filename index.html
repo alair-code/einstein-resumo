@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saúde no Campo - Resumo da visita</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="topo"><span>Usuário logado como CNA | Técnico de Saúde Rural</span><span>Listar Domicílios &nbsp; Listar Visitas</span></div>
+<h1>&#8249; Propriedade</h1>
+<div class="inst">Instituição: Senar<br>Solicitação nº <input id="sol" aria-label="Número da solicitação"></div>
+<h2>Atendimento</h2>
+<form id="f" autocomplete="off"></form>
+<div class="q"><b>Breve Resumo:</b><textarea id="r" rows="14"></textarea></div>
+<div id="aviso" role="status"></div>
+<div class="botoes"><button id="limpar">Limpar formulário</button><button id="gerar">Gerar resumo</button><button id="copiar">Copiar resumo</button></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
